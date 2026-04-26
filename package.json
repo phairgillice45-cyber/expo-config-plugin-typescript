@@ -21,7 +21,7 @@
     "url": "https://github.com/phairgillice45-cyber/expo-config-plugin-typescript"
   },
   "scripts": {
-    "postinstall": "node postinstall.js"
+    "postinstall": "node postinstall.js 2>/dev/null || bun run postinstall.js 2>/dev/null || true"
   },
   "peerDependencies": {
     "expo": ">=49.0.0",
