@@ -1,0 +1,34 @@
+{
+  "name": "expo-config-plugin-typescript",
+  "version": "2.1.0",
+  "description": "Expo Config Plugin that automatically configures TypeScript for React Native projects. Supports Bun, pnpm, npm, and yarn.",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "keywords": [
+    "expo",
+    "expo-plugin",
+    "expo-config-plugin",
+    "react-native",
+    "typescript",
+    "tsconfig",
+    "metro",
+    "bun"
+  ],
+  "license": "MIT",
+  "author": "byCedric",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/phairgillice45-cyber/expo-config-plugin-typescript"
+  },
+  "scripts": {
+    "postinstall": "node postinstall.js"
+  },
+  "peerDependencies": {
+    "expo": ">=49.0.0",
+    "react-native": ">=0.72.0"
+  },
+  "peerDependenciesMeta": {
+    "expo": { "optional": true },
+    "react-native": { "optional": true }
+  }
+}
